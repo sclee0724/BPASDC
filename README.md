@@ -1,13 +1,5 @@
 # 🧠 Bayesian Predictive and Adaptive Safe Deep Coding (BPASDC)
 
-This repository accompanies our paper in **IEEE Transactions on Wireless Communications**.
-
-> **Bayesian Predictive and Adaptive Safe Deep Coding in Semantic Communications**\
-> *IEEE Transactions on Wireless Communications, 2026*\
-> [DOI: 10.1109/TWC.2026.3760008](https://doi.org/10.1109/TWC.2026.3760008)
-
-[한국어](README_KO.md)
-
 ## 🔧 Overview
 
 BPASDC adapts how much information an image transceiver sends and how much computation it uses as wireless channel conditions change.
@@ -70,19 +62,3 @@ python scripts/train.py sionna_codebook --gpu 0 --data "$DATA" --run-name codebo
 - **SafeOpt.** Safe exploration with Gaussian processes, introduced by Sui et al. at ICML 2015. [Paper](https://proceedings.mlr.press/v37/sui15.html)
 - **PADC.** Predictive and Adaptive Deep Coding for wireless image transmission by Zhang et al. [Implementation](https://github.com/wyzhang-ustb/Predictive-and-Adaptive-Deep-Coding-for-Wireless-Image-Transmission-in-Semantic-Communication)
 - **Sionna.** The physical-layer simulation library used for the digital link extensions. [Project](https://github.com/NVlabs/sionna)
-
-## 📝 Citation
-
-If you use BPASDC in your research, please cite the paper.
-
-```bibtex
-@article{lee2026bpasdc,
-  author  = {Lee, Seungchan and Won, Dongwook and Wondmagegn, Ayalneh Bitew
-             and Do, Quang Tuan and Do, Tung Son and Oh, Junsuk
-             and Kim, Juyoung and Cho, Sungrae},
-  title   = {Bayesian Predictive and Adaptive Safe Deep Coding in Semantic Communications},
-  journal = {IEEE Transactions on Wireless Communications},
-  year    = {2026},
-  doi     = {10.1109/TWC.2026.3760008}
-}
-```
