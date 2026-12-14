@@ -1,4 +1,4 @@
-# 🧠 Bayesian Predictive and Adaptive Safe Deep Coding (BPASDC)
+# Bayesian Predictive and Adaptive Safe Deep Coding (BPASDC)
 
 ## 🔧 Overview
 
