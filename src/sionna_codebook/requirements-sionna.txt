@@ -1,0 +1,2 @@
+-r requirements-measure.txt
+sionna-no-rt==2.2.1

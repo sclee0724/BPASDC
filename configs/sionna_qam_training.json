@@ -1,0 +1,11 @@
+{
+  "demapper_epochs": 3,
+  "joint_epochs": 12,
+  "encoder_epochs": 0,
+  "train_images": 12000,
+  "val_images": 192,
+  "train_batch_size": 64,
+  "train_seed": 912020,
+  "validate_every": 2,
+  "precision": "bf16"
+}

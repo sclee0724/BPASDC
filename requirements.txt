@@ -1,0 +1,6 @@
+numpy>=1.26,<3
+pandas>=2,<4
+matplotlib>=3.8,<4
+Pillow>=10
+huggingface_hub>=0.34
+sionna-no-rt==2.2.1

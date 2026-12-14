@@ -1,0 +1,387 @@
+{
+  "version": "80.0",
+  "bank_fingerprint": "f65e8beaa1b8ce395e6932de471a70d8f09e164509ad35ca51cd0bb7fd98f778",
+  "selected": [
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 14.0,
+        "allowance": 1.5,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    }
+  ],
+  "candidates": [
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 3.0,
+        "allowance": 1.0,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 5,
+      "sham_rate": 0.007575757575757576,
+      "p95_delay": 1.0,
+      "qualified": false
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 3.0,
+        "allowance": 1.0,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 5,
+      "sham_rate": 0.007575757575757576,
+      "p95_delay": 1.0,
+      "qualified": false
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 3.0,
+        "allowance": 1.5,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 1,
+      "sham_rate": 0.0015151515151515152,
+      "p95_delay": 1.0,
+      "qualified": false
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 3.0,
+        "allowance": 1.5,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 1,
+      "sham_rate": 0.0015151515151515152,
+      "p95_delay": 1.0,
+      "qualified": false
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 3.0,
+        "allowance": 2.0,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 3.0,
+        "allowance": 2.0,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 6.0,
+        "allowance": 1.0,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 2,
+      "sham_rate": 0.0030303030303030303,
+      "p95_delay": 2.0,
+      "qualified": false
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 6.0,
+        "allowance": 1.0,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 2,
+      "sham_rate": 0.0030303030303030303,
+      "p95_delay": 2.0,
+      "qualified": false
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 6.0,
+        "allowance": 1.5,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 6.0,
+        "allowance": 1.5,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 6.0,
+        "allowance": 2.0,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 6.0,
+        "allowance": 2.0,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 10.0,
+        "allowance": 1.0,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 1,
+      "sham_rate": 0.0015151515151515152,
+      "p95_delay": 2.0,
+      "qualified": false
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 10.0,
+        "allowance": 1.0,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 1,
+      "sham_rate": 0.0015151515151515152,
+      "p95_delay": 2.0,
+      "qualified": false
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 10.0,
+        "allowance": 1.5,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 10.0,
+        "allowance": 1.5,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 10.0,
+        "allowance": 2.0,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 10.0,
+        "allowance": 2.0,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 14.0,
+        "allowance": 1.0,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 1,
+      "sham_rate": 0.0015151515151515152,
+      "p95_delay": 2.0,
+      "qualified": false
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 14.0,
+        "allowance": 1.0,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 1,
+      "sham_rate": 0.0015151515151515152,
+      "p95_delay": 2.0,
+      "qualified": false
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 14.0,
+        "allowance": 1.5,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 14.0,
+        "allowance": 1.5,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 14.0,
+        "allowance": 2.0,
+        "rebase_window": 3,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    },
+    {
+      "pilot_n": 16,
+      "config": {
+        "threshold": 14.0,
+        "allowance": 2.0,
+        "rebase_window": 5,
+        "cooldown": 5
+      },
+      "missed": 0,
+      "extra": 0,
+      "sham_alarms": 0,
+      "sham_rate": 0.0,
+      "p95_delay": 2.0,
+      "qualified": true
+    }
+  ],
+  "feature_role": "calibration",
+  "fit_role": "dev_fit",
+  "audit_or_confirmation_used": false,
+  "unqualified_policy": "detected-reset guard only; declared-reset comparator unaffected"
+}

@@ -1,0 +1,5 @@
+# Preserve the user's working CUDA torch/torchvision pair (previous V6 server: torch2.7.1/vision0.22.1cu126).
+# V7.6 functional validation uses CPU PyTorch; real H200/CIFAR gain is measured on the server.
+numpy>=1.26,<3
+pandas>=2,<4
+matplotlib>=3.8,<4

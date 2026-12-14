@@ -1,0 +1,2 @@
+-r requirements-base.txt
+pandas>=2,<4

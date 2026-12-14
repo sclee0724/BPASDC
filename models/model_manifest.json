@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "base/transceiver/selected.pt",
+      "source_archive_path": "bases/paper_v902/transceiver/selected.pt",
+      "sha256": "91fb2a567036c329a688de71fa6b58f671e351bf6b9348a599b651fc883a1fb8",
+      "bytes": 293264169,
+      "archive_group": "selected"
+    },
+    {
+      "path": "classifier/classifier/best.pt",
+      "source_archive_path": "classifiers/paper_v902/best.pt",
+      "sha256": "34f5854296a94b9ec7b0d4f4613008a6e81f6455e2dacb3b4f92badd5e2d782d",
+      "bytes": 95130619,
+      "archive_group": "selected"
+    },
+    {
+      "path": "classifier/classifier/evaluation_policy.pt",
+      "source_archive_path": "classifiers/paper_v902/evaluation_policy.pt",
+      "sha256": "73b7ec8820021d8802d523ed2c2a906145ca09980b758e348da7fdd98c75795b",
+      "bytes": 1453,
+      "archive_group": "selected"
+    },
+    {
+      "path": "qam/training/selected.pt",
+      "source_archive_path": "sionna_qam_v912/training/selected.pt",
+      "sha256": "9592bf439190e27a72ca5f9e301b0960439603e5840a56a687de020353b9b54a",
+      "bytes": 293313245,
+      "archive_group": "selected"
+    },
+    {
+      "path": "codebook/Q128/training/selected.pt",
+      "source_archive_path": "sionna_codebook_v913/Q128/training/selected.pt",
+      "sha256": "5df76fbe2e2ce3f7c5e9349d57cc1464cdcbc2e310add7da7617b003c99c5228",
+      "bytes": 293329369,
+      "archive_group": "selected"
+    },
+    {
+      "path": "codebook/Q256/training/selected.pt",
+      "source_archive_path": "sionna_codebook_v913/Q256/training/selected.pt",
+      "sha256": "582559081110447bcf561e68f484ba7c47b2b46f66fc15cf576a87a3b1a21287",
+      "bytes": 293329945,
+      "archive_group": "selected"
+    },
+    {
+      "path": "codebook/Q64/training/selected.pt",
+      "source_archive_path": "sionna_codebook_v913/Q64/training/selected.pt",
+      "sha256": "69748e8fd6677648174e651e116e8f9f3f10cf29845c44e8c7e537682f943e48",
+      "bytes": 293327897,
+      "archive_group": "selected"
+    },
+    {
+      "path": "base/config.json",
+      "source_archive_path": "bases/paper_v902/config.json",
+      "sha256": "5724f6ef0229c2980fca1a93781b54e5a6869860c87763b3ac4fe654fbfed2e6",
+      "bytes": 3214,
+      "archive_group": "selected"
+    },
+    {
+      "path": "base/settings.json",
+      "source_archive_path": "bases/paper_v902/settings.json",
+      "sha256": "91e172d5ee4688a04dc15741b99a8b47d90b8ec39f706f0310ee30538007f7d4",
+      "bytes": 6762,
+      "archive_group": "selected"
+    },
+    {
+      "path": "base/transceiver/selection.json",
+      "source_archive_path": "bases/paper_v902/transceiver/selection.json",
+      "sha256": "848091fb0b5ecc9cea9672f68c6b8898645deada706c32e1f3394aee11fac3fe",
+      "bytes": 1134,
+      "archive_group": "selected"
+    },
+    {
+      "path": "classifier/config.json",
+      "source_archive_path": "classifiers/paper_v902/config.json",
+      "sha256": "0933accccda9432adc06ec1be07bc566410203954bb8614020233deaf878e0d6",
+      "bytes": 3181,
+      "archive_group": "selected"
+    },
+    {
+      "path": "qam/training/selection.json",
+      "source_archive_path": "sionna_qam_v912/training/selection.json",
+      "sha256": "b83482831cc954cf41934c1391e95903c63f61bd0ef9b121b311dafa3409dc9c",
+      "bytes": 76086,
+      "archive_group": "selected"
+    },
+    {
+      "path": "codebook/Q128/training/selection.json",
+      "source_archive_path": "sionna_codebook_v913/Q128/training/selection.json",
+      "sha256": "bd851aee272c536eded6dd42093674c9304f271ce4eb668a313801a46667cdef",
+      "bytes": 77754,
+      "archive_group": "selected"
+    },
+    {
+      "path": "codebook/Q256/training/selection.json",
+      "source_archive_path": "sionna_codebook_v913/Q256/training/selection.json",
+      "sha256": "e323a692cbfeb724025e196c101d6fa6c21fa68d24cb7af00da2625f95c7a6d0",
+      "bytes": 77924,
+      "archive_group": "selected"
+    },
+    {
+      "path": "codebook/Q64/training/selection.json",
+      "source_archive_path": "sionna_codebook_v913/Q64/training/selection.json",
+      "sha256": "5114c04de9edf260e386c6bc4284b4545fc8e8cc95512122e6768ce33905d59a",
+      "bytes": 77979,
+      "archive_group": "selected"
+    },
+    {
+      "path": "initialization/config.json",
+      "source_archive_path": "source_model/config.json",
+      "sha256": "ffd2aab507f3965e20c046ed21cfb8771a8deed9e1e14e2c8cada3ad571a0218",
+      "bytes": 3219,
+      "archive_group": "initialization"
+    },
+    {
+      "path": "initialization/experiment_settings.json",
+      "source_archive_path": "source_model/experiment_settings.json",
+      "sha256": "661259a198a3bdb006e122249bd289dc8c05861693e2830ab204da0540d0e84a",
+      "bytes": 6054,
+      "archive_group": "initialization"
+    },
+    {
+      "path": "initialization/transceiver/selected.pt",
+      "source_archive_path": "source_model/transceiver/selected.pt",
+      "sha256": "02879cf517c749f3d41ea19b968b2898bc6f2fc0438bbbe4c6a48dccce1161dc",
+      "bytes": 284694811,
+      "archive_group": "initialization"
+    },
+    {
+      "path": "initialization/transceiver/selection.json",
+      "source_archive_path": "source_model/transceiver/selection.json",
+      "sha256": "797ec477c42fff0efa43519a9e2891bc2715ac80c60e1074367b82a3c33c45e3",
+      "bytes": 12725,
+      "archive_group": "initialization"
+    }
+  ],
+  "selection": {
+    "base": "retain_decoder adaptation",
+    "qam": {
+      "epoch": 10,
+      "stage": "receiver"
+    },
+    "q64": {
+      "epoch": 2,
+      "stage": "demapper"
+    },
+    "q128": {
+      "epoch": 2,
+      "stage": "demapper"
+    },
+    "q256": {
+      "epoch": 2,
+      "stage": "demapper"
+    },
+    "initialization": "recorded warm-start source"
+  },
+  "source_model_state_digest": "ddc247bb640b8d313e1cfc3f70c3449b9bc62b880ff49e08f9e29856714e19c5",
+  "archives": {
+    "selected": "BPASDC_hf_weights.zip",
+    "initialization": "BPASDC_training_dependencies.zip"
+  },
+  "repo_id": "sclee0724/BPASDC",
+  "github_repo": "sclee0724/BPASDC"
+}
